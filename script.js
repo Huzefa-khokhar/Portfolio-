@@ -241,7 +241,7 @@ ${name}`
 
             // Open the user's default email application
 
-            const recipient = 'codecraft.tech.53@gmail.com';
+            const recipient = 'kasimhuzefa521@gmail.com;
 
             const mailtoLink =
                 `mailto:${recipient}?subject=${emailSubject}&body=${emailBody}`;
